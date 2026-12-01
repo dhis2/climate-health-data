@@ -1,10 +1,10 @@
 ## Chap-compatible CSV datasets
 
-This repository contains **data only**. It does not include code or pipelines.
+This repository publishes climate and health datasets for Chap, including **experimental datasets created using an early version of [Open Geo Service](https://github.com/dhis2/open-geo-service)**.
 
-The datasets here are **already harmonized** from sources such as OpenDengue and the published Malawi malaria series by Elling et al. They are published in a format that can be downloaded and consumed directly by [Chap](https://chap.dhis2.org). See the [Chap evaluation workflow documentation](https://chap.dhis2.org/chap-modeling-platform/chap-cli/evaluation-workflow) for detailed information on how to use these CSV files in a Chap evaluation.
+The **Malawi malaria dataset** is one example. We used Open Geo Service to summarize rainfall by district, then paired those estimates with monthly malaria case counts published by Elling et al. See the [Malawi dataset notes](mwi/README.md) for sources, licences, methods and known limitations.
 
-**The Malawi malaria dataset is experimental.** We used an early version of Open Geo Service to aggregate environmental data by district and paired those estimates with monthly malaria case counts from Elling et al. See the [Malawi dataset notes](mwi/README.md) for sources, licences, methods and known limitations.
+This repository contains **data only**. Its harmonized CSVs, including datasets derived from OpenDengue, can be downloaded and used directly in [Chap](https://chap.dhis2.org). See the [Chap evaluation workflow](https://chap.dhis2.org/chap-modeling-platform/chap-cli/evaluation-workflow) for instructions.
 
 ---
 
@@ -67,7 +67,7 @@ How missing values are handled (e.g. imputation, masking, row removal) is a **mo
 
 ## Scope and intent
 
-- This repository publishes **final, model-ready data artifacts**
+- This repository publishes harmonized datasets for Chap evaluations
 - It does not document upstream ingestion or harmonization pipelines
 - It does not prescribe modeling or imputation strategies
 
